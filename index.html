@@ -138,20 +138,20 @@ footer{background:var(--bk);padding:50px 0 30px;border-top:1px solid #d4b67533;c
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
 <script>
 /* ================= EDIT HERE: SCREENSHOT & PROJECT CONFIG =================
- Upload an image to assets/images/ then add one line below. Missing images are hidden automatically.
+ Upload an image to images/ then add one line below. Missing images are hidden automatically.
  Use ONLY anonymized screenshots (no campaign, client, phone or account details). */
-const META=[1,2,3,4,5,6].map(n=>({src:`assets/images/meta-result-${n}.webp`,title:'Meta Ads result screenshot',order:n}));
+const META=[1,2,3,4,5,6].map(n=>({src:`images/meta-result-${n}.webp`,title:'Meta Ads result screenshot',order:n}));
 const GOOGLE=[
  {src:'https://rishabhsingh200612-sketch.github.io/images/google1.png',title:'Google Ads result screenshot',order:1}, /* unverified: hidden if it fails to load */
  {src:'https://rishabhsingh200612-sketch.github.io/images/google2.png',title:'Google Ads result screenshot',order:2},
  {src:'https://rishabhsingh200612-sketch.github.io/images/google3.png',title:'Google Ads result screenshot',order:3},
- ...[1,2,3,4,5].map(n=>({src:`assets/images/google-result-${n}.webp`,title:'Google Ads result screenshot',order:10+n}))];
+ ...[1,2,3,4,5].map(n=>({src:`images/google-result-${n}.webp`,title:'Google Ads result screenshot',order:10+n}))];
 const PROJECTS=[ /* shown only after you confirm the link works and you have permission; set show:false to hide */
- {name:'Devbhoomee Ayurveda',cat:'Ayurvedic Business Website',url:'https://devbhoomeeayurveda.github.io/website/',img:'assets/images/devbhoomee-ayurveda.webp',show:true,star:true},
- {name:'Shani Mandir Alipur',cat:'Religious Organization Website',url:'https://shanimandiralipur.com/',img:'assets/images/shani-mandir.webp',show:true},
- {name:'Matrimonial Today',cat:'Matrimonial Website',url:'https://matrimonialtoday.com/',img:'assets/images/matrimonial-today.webp',show:true},
- {name:'Plot & Land Property',cat:'Real Estate Website',url:'https://plotlandproperty.com/',img:'assets/images/plot-land-property.webp',show:true},
- {name:'Skinny to Fit',cat:'Fitness & Wellness Website',url:'https://rishabhsingh200612-sketch.github.io/skinny-to-fit/',img:'assets/images/skinny-to-fit.webp',show:true},
+ {name:'Devbhoomee Ayurveda',cat:'Ayurvedic Business Website',url:'https://devbhoomeeayurveda.github.io/website/',img:'images/devbhoomee-ayurveda.webp',show:true,star:true},
+ {name:'Shani Mandir Alipur',cat:'Religious Organization Website',url:'https://shanimandiralipur.com/',img:'images/shani-mandir.webp',show:true},
+ {name:'Matrimonial Today',cat:'Matrimonial Website',url:'https://matrimonialtoday.com/',img:'images/matrimonial-today.webp',show:true},
+ {name:'Plot & Land Property',cat:'Real Estate Website',url:'https://plotlandproperty.com/',img:'images/plot-land-property.webp',show:true},
+ {name:'Skinny to Fit',cat:'Fitness & Wellness Website',url:'https://rishabhsingh200612-sketch.github.io/skinny-to-fit/',img:'images/skinny-to-fit.webp',show:true},
  {name:'Dolphin',cat:'Website Project',url:'https://rishabhsingh200612-sketch.github.io/dolphin/',img:'',show:false},
  {name:'Princess',cat:'Website Project',url:'https://rishabhsingh200612-sketch.github.io/princess/',img:'',show:false},
  {name:'Rishab',cat:'Website Project',url:'https://rishabhsingh200612-sketch.github.io/rishab/',img:'',show:false},
